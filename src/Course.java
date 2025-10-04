@@ -1,0 +1,16 @@
+import java.util.*;
+public class Course {
+    private String courseName;
+    private List<Student> students;
+    public Course(String courseName) {
+        this.courseName = courseName;
+        this.students = new ArrayList<>();
+    }
+    public void addStudent(Student student) {
+        students.add(student);
+    }
+    public String toString(){
+        return "course:"+courseName +", students:"+students;
+    }
+
+}
